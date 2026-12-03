@@ -1,15 +1,76 @@
 <div align="center">
 
-[![Hollow Thaw 动态横幅](./assets/header.svg)](./assets/header.svg)
+![Hollow Thaw](./assets/background.svg)
 
-# Hollow Thaw
+</div>
 
-[![轨道动画](./assets/orbit.svg)](./assets/orbit.svg)
+---
 
-[![撒花动画](./assets/confetti.svg)](./assets/confetti.svg)
+## 🧭 关于我
 
-[![渐变白色指针与粒子拖尾](./assets/cursor.svg)](./assets/cursor.svg)
+- 💻 在探索：Web 开发、自动化脚本与效率工具
+- 🌱 持续学习：编程基础与工程实践
+- 🎯 兴趣：把重复的事情自动化，把复杂的问题讲清楚
+- ⚡ 一句话：写代码，解决问题，保持好奇。
 
-<sub>动画自动播放 · 鼠标移到图片上会变成手型，点击可放大查看</sub>
+---
+
+## 🚀 最近在忙什么
+
+- 🔭 正在做：完善个人项目和 GitHub 主页
+- 🌱 正在学：前端与 Python 相关技术
+
+---
+
+## 🛠️ 技术栈
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+## 📊 GitHub 数据
+
+<div align="center">
+
+[![Hollow Thaw's GitHub stats](https://github-readme-stats.vercel.app/api?username=YHTzzzzzzz&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true)](https://github.com/anuraghazra/github-readme-stats)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YHTzzzzzzz&layout=compact&theme=github_dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+
+</div>
+
+---
+
+## 💬 联系我
+
+- 💬 交流：欢迎在仓库 Issue 区留言
+
+---
+
+## ⚡ 一点小彩蛋
+
+- 😄 正在用的装备：Windows + 浏览器 + 编辑器
+- 🍵 续命饮品：咖啡 / 茶
+- 🎧 写代码时常听：白噪音 / 歌单
+
+---
+
+<div align="center">
+
+⭐ 如果某个项目对你有帮助，欢迎点个 Star！
+
+**Made with 代码 and 咖啡 by Hollow Thaw**
 
 </div>

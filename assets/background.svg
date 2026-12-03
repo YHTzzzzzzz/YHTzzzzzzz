@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180" width="680" height="180" role="img" aria-label="Hollow Thaw 背景图">
+  <rect width="680" height="180" rx="20" fill="#242429"/>
+  <rect x="16" y="16" width="648" height="148" rx="14" fill="none" stroke="#3A3A42" stroke-width="1"/>
+  <circle cx="52" cy="90" r="6" fill="#B4B4B4"/>
+  <text x="78" y="104" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="42" fill="#B4B4B4">Hollow Thaw</text>
+</svg>
