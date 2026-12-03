@@ -45,9 +45,11 @@
 
 <div align="center">
 
-[![Hollow Thaw's GitHub stats](https://github-readme-stats.vercel.app/api?username=YHTzzzzzzz&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YHTzzzzzzz&layout=compact&theme=github_dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Followers](https://img.shields.io/github/followers/YHTzzzzzzz?style=for-the-badge&logo=github&label=followers&color=2f81f7)](https://github.com/YHTzzzzzzz)
+[![Stars](https://img.shields.io/github/stars/YHTzzzzzzz?style=for-the-badge&logo=github&label=stars&color=f0a524)](https://github.com/YHTzzzzzzz?tab=repositories)
+[![Forks](https://img.shields.io/github/forks/YHTzzzzzzz?style=for-the-badge&logo=github&label=forks&color=7ee787)](https://github.com/YHTzzzzzzz?tab=repositories)
+[![Repos](https://img.shields.io/github/repos/YHTzzzzzzz?style=for-the-badge&logo=github&label=repos&color=7f77dd)](https://github.com/YHTzzzzzzz?tab=repositories)
+[![Top language](https://img.shields.io/github/languages/top/YHTzzzzzzz?style=for-the-badge&logo=github&color=378add)](https://github.com/YHTzzzzzzz?tab=repositories)
 
 </div>
 
