@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="渐变白色指针与自动飘动的粒子">
+  <defs>
+    <linearGradient id="arrowFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FBFF"/>
+      <stop offset="100%" stop-color="#DCE9F8"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#8FA9C8" flood-opacity=".3"/>
+    </filter>
+  </defs>
+
+  <rect width="560" height="220" rx="18" fill="#F7F9FC" stroke="#E5EAF2" stroke-width="1"/>
+  <path d="M 512 54 C 430 84, 350 124, 246 158" fill="none" stroke="#D7E3F2" stroke-width="2" stroke-dasharray="4 10"/>
+
+  <g filter="url(#soft)">
+    <animateTransform attributeName="transform" type="translate" values="0 0; 5 -5; 0 0" dur="4s" repeatCount="indefinite"/>
+    <path d="M118 42 L118 150 L146 122 L164 158 L184 149 L166 113 L202 111 Z" fill="url(#arrowFill)" stroke="#9BB8D8" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M196 36 H258 A14 14 0 0 1 272 50 V74 A14 14 0 0 1 258 88 H212 L196 104 Z" fill="url(#arrowFill)" stroke="#C7D6E8" stroke-width="1.4" stroke-linejoin="round"/>
+  </g>
+
+  <g fill="url(#arrowFill)" stroke="#AFC6E0" stroke-width="1">
+    <circle r="6">
+      <animateMotion dur="3.4s" begin="0s" repeatCount="indefinite" path="M 520 40 C 440 70, 360 110, 250 150"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.4s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="4">
+      <animateMotion dur="3.8s" begin=".7s" repeatCount="indefinite" path="M 540 90 C 460 110, 380 140, 270 165"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.8s" begin=".7s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7">
+      <animateMotion dur="4.2s" begin="1.3s" repeatCount="indefinite" path="M 530 140 C 450 150, 370 160, 280 178"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="4.2s" begin="1.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3">
+      <animateMotion dur="3.1s" begin="2s" repeatCount="indefinite" path="M 500 70 C 420 100, 340 130, 240 160"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.1s" begin="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="5">
+      <animateMotion dur="3.6s" begin="2.6s" repeatCount="indefinite" path="M 550 110 C 470 130, 390 150, 290 172"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" begin="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g fill="#B5D4F4">
+    <circle cx="330" cy="60" r="2.5">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="410" cy="150" r="2">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.8s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="480" cy="105" r="2.5">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.6s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
