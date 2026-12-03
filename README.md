@@ -47,9 +47,7 @@
 
 [![Followers](https://img.shields.io/github/followers/YHTzzzzzzz?style=for-the-badge&logo=github&label=followers&color=2f81f7)](https://github.com/YHTzzzzzzz)
 [![Stars](https://img.shields.io/github/stars/YHTzzzzzzz?style=for-the-badge&logo=github&label=stars&color=f0a524)](https://github.com/YHTzzzzzzz?tab=repositories)
-[![Forks](https://img.shields.io/github/forks/YHTzzzzzzz?style=for-the-badge&logo=github&label=forks&color=7ee787)](https://github.com/YHTzzzzzzz?tab=repositories)
-[![Repos](https://img.shields.io/github/repos/YHTzzzzzzz?style=for-the-badge&logo=github&label=repos&color=7f77dd)](https://github.com/YHTzzzzzzz?tab=repositories)
-[![Top language](https://img.shields.io/github/languages/top/YHTzzzzzzz?style=for-the-badge&logo=github&color=378add)](https://github.com/YHTzzzzzzz?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-YHTzzzzzzz-181717?style=for-the-badge&logo=github)](https://github.com/YHTzzzzzzz)
 
 </div>
 
